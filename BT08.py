@@ -1,0 +1,13 @@
+import numpy as np
+matrix = np.random.randint(1, 11, size=(3, 3))
+print("Ma trận gốc:\n", matrix)
+matrix_inv = np.linalg.inv(matrix)
+print("Ma trận nghịch đảo:\n", matrix_inv)
+eig_vals, eig_vecs = np.linalg.eig(matrix)
+print("Giá trị riêng của ma trận gốc:\n", eig_vals)
+print("Véc tơ riêng của ma trận gốc:\n", eig_vecs)
+eig_vals_inv, eig_vecs_inv = np.linalg.eig(matrix_inv)
+print("Giá trị riêng của ma trận nghịch đảo:\n", eig_vals_inv)
+print("Véc tơ riêng của ma trận nghịch đảo:\n", eig_vecs_inv)
+comparison = np.dot(matrix, matrix_inv)
+print("Tích của ma trận gốc và ma trận nghịch đảo:\n", comparison)
